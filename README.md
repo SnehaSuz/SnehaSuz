@@ -19,5 +19,5 @@ Python · R · SQL · Jupyter Notebook · Git
 - Personal projects and experiments
 
 ### Find me elsewhere
-[LinkedIn](www.linkedin.com/in/snehasujoydas) · [GitHub](https://github.com/SnehaSuz)
+[LinkedIn](https://www.linkedin.com/in/snehasujoydas/) · [GitHub](https://github.com/SnehaSuz)
 
